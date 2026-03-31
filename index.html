@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Plantilla Caso de Uso</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+  }
+
+  .container {
+    width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #000;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 5px;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  td {
+    border: 1px solid black;
+    padding: 8px;
+    vertical-align: top;
+  }
+
+  .label {
+    width: 30%;
+    font-weight: bold;
+    background: #eaeaea;
+  }
+
+  textarea, input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: inherit;
+  }
+
+  textarea {
+    resize: none;
+    height: 60px;
+  }
+
+  .btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  @media print {
+    .btn {
+      display: none;
+    }
+    body {
+      background: white;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>CASO DE USO</h1>
+  <h2>Análisis y Diseño de Sistemas</h2>
+
+  <table>
+    <tr>
+      <td class="label">Nombre del Caso de Uso</td>
+      <td><input type="text"></td>
+    </tr>
+    <tr>
+      <td class="label">Actor(es)</td>
+      <td><input type="text"></td>
+    </tr>
+    <tr>
+      <td class="label">Descripción</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Precondiciones</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Flujo Principal</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Flujos Alternos</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Postcondiciones</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Suposiciones</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Garantía de éxito</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Garantía mínima</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Requerimientos cumplidos</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Cuestiones pendientes</td>
+      <td><textarea></textarea></td>
+    </tr>
+    <tr>
+      <td class="label">Prioridad</td>
+      <td><input type="text"></td>
+    </tr>
+    <tr>
+      <td class="label">Riesgo</td>
+      <td><input type="text"></td>
+    </tr>
+  </table>
+
+  <button class="btn" onclick="window.print()">Imprimir / Guardar en PDF</button>
+</div>
+
+</body>
+</html>
